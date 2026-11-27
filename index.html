@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vzk1k</title>
+<style>
+:root{--bg:#f3f6f4;--ink:#13302b;--mute:#5d7570;--acc:#2447d6;--accink:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2c254d;--ink:#ffffff;--mute:#8aa39d;--acc:#ffffff;--accink:#0b1220;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#ff2b19;--ink:#e6f0ed;--mute:#8aa39d;--acc:#ff7b7b;--accink:#0b1220;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:480px;margin:0 auto;padding:18vh 24px 40px}
+h1{font-size:30px;line-height:1.1;margin:0 0 12px}
+p{color:var(--mute);margin:0 0 28px}
+button{font:inherit;font-weight:700;background:var(--acc);color:var(--accink);border:0;border-radius:12px;padding:14px 22px}
+main{padding-top:48px}
+h1{font-size:34px;letter-spacing:-0.02em}
+h2{font-size:20px;margin:32px 0 12px}
+ul{background:rgba(127,127,127,.12);border-radius:16px;padding:16px 16px 16px 36px;margin:0 0 28px}
+li{margin-bottom:10px}
+li:last-child{margin-bottom:0}
+button{width:100%;padding:16px;font-size:18px}
+button:active{transform:scale(.98)}
+  ul{background:rgba(20,16,50,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+h2{color:var(--acc)}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;display:flex;flex-wrap:wrap;justify-content:space-around;align-content:space-around;gap:18px;padding:12px}
+.bg span{opacity:.12;font-size:40px;transform:rotate(-10deg)}
+.bg span:nth-child(even){transform:rotate(12deg);font-size:32px}
+.bg .t{font:700 20px/1 monospace;padding:8px 12px;border-radius:10px;color:#fff}
+.bg .html{background:#e44d26}
+.bg .css{background:#264de4}
+.bg .js{background:#f7df1e;color:#000}
+.bg .py{background:#3776ab}
+.bg .sql{background:#00758f}
+.bg .git{background:#f05032}
+.bg .php{background:#777bb4}
+.bg .cpp{background:#00599c}
+</style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+  <span>💻</span><span class="t html">HTML</span><span>🖥️</span>
+  <span>⌨️</span><span class="t css">CSS</span><span>🖱️</span>
+  <span>📱</span><span class="t js">JS</span><span>🌐</span>
+  <span>⚙️</span><span class="t py">PY</span><span>🔒</span>
+  <span>🤖</span><span class="t sql">SQL</span><span>🗄️</span>
+  <span>☁️</span><span class="t git">Git</span><span>🐛</span>
+  <span>🔌</span><span class="t php">PHP</span><span>💾</span>
+  <span>📡</span><span class="t js">{ }</span><span>🧩</span>
+  <span>🛰️</span><span class="t cpp">C++</span><span>🔍</span>
+  <span>📊</span><span class="t py">&lt;/&gt;</span><span>🎮</span>
+  </div>
+<main>
+  <h1>Делаю сайты-визитки</h1>
+  <p>Помогаю малому бизнесу: кафе, мастерам, салонам.</p>
+  <h2>Что вы получите</h2>
+  <ul>
+    <li>Аккуратный сайт на одну страницу</li>
+    <li>Удобный вид на телефоне</li>
+    <li>Кнопку связи с вами в Telegram</li>
+  </ul>
+  <h2>Первые проекты</h2>
+  <p>Беру первые заказы со скидкой в обмен на отзыв.</p>
+  <button>Написать в Telegram</button>
+</main>
+<script>
+  document.querySelector("button").onclick = function () {
+  window.location.href = "https://t.me/kipoadmin";
+};
+  </script>
+</body>
+</html>
